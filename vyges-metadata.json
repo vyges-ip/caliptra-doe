@@ -14,7 +14,7 @@
     "digital"
   ],
   "created": "2026-03-27T20:52:56Z",
-  "updated": "2026-04-02T03:11:53Z",
+  "updated": "2026-12-31T05:42:02Z",
   "source": {
     "type": "git",
     "url": "https://github.com/chipsalliance/caliptra-rtl",
@@ -269,5 +269,6 @@
     "width_clean": false,
     "no_sv_keyword_conflicts": true
   },
-  "defines": []
+  "defines": [],
+  "top_module": "doe_ctrl"
 }
